@@ -1,0 +1,257 @@
+
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS DEL CUERPO */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h2 {
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+/* MENU DE NAVEGACION */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* EFECTO DEL MENU */
+nav ul li a:hover {
+    background-color: #4a90c2;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+/* TITULOS */
+h1 {
+    color: #1e3a5f;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #24527a;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4a90c2;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #356b91;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* PARRAFOS */
+p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* LISTAS */
+section ul {
+    padding-left: 30px;
+    margin-bottom: 15px;
+}
+
+section ul li {
+    margin-bottom: 8px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #1e3a5f;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+tr:nth-child(even) {
+    background-color: #eaf2f8;
+}
+
+/* ENLACES */
+a {
+    color: #2471a3;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* IMAGENES */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* VIDEO */
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* DISEÑO PARA CELULARES */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 95%;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+
+}
+
+/* FORMULARIO DE CONSULTAS */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #4a90c2;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    padding: 12px;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+form button:hover {
+    background-color: #4a90c2;
+}
