@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Jorge Mario Misas Agudelo</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <h2>PORTAFOLIO PERSONAL</h2>
+
+        <!-- MENU DE NAVEGACION -->
+        <nav>
+            <ul>
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="#formacion">Formación</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#consultas">Consultas</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- PERFIL -->
+        <section id="perfil">
+
+            <h1>Jorge Mario Misas Agudelo</h1>
+
+            <h2>Mi perfil</h2>
+
+            <p>
+                Mi nombre es Jorge Mario Misas Agudelo.
+                Soy estudiante interesado en la programación,
+                el desarrollo web y las nuevas tecnologías.
+                Me gusta aprender nuevos conocimientos y
+                desarrollar proyectos informáticos.
+            </p>
+
+        </section>
+
+        <!-- FORMACION -->
+        <section id="formacion">
+
+            <h2>Mi formación académica</h2>
+
+            <table>
+
+                
+
+                <thead>
+                    <tr>
+                        <th>Formación</th>
+                        <th>Periodo</th>
+                        <th>Experiencia</th>
+                        <th>Aprendizaje</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Tecnico en analisis y desarrollo de software</td>
+                        <td>Actualmente 2026</td>
+                        <td>Ceacion de proyectos basicos </td>
+                        <td>Poder ejecutar varias herramientas para la creacion de programas</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tecnico en mantenimiento de pc</td>
+                        <td>2007</td>
+                        <td>Analizar problemas de hardware</td>
+                        <td>diferentes tipos de hardware</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+
+            <h2>Mis habilidades</h2>
+
+            <h3>Conocimientos técnicos</h3>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Python</li>
+                <li>C#</li>
+                <li>MySQL</li>
+            </ul>
+
+            <h3>Habilidades personales</h3>
+
+            <ul>
+                <li>Trabajo en equipo</li>
+                <li>Responsabilidad</li>
+                <li>Aprendizaje continuo</li>
+                <li>Resolución de problemas</li>
+            </ul>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+
+            <h2>Mis proyectos</h2>
+
+            <article>
+
+                <h3>Proyecto de matrícula de estudiantes</h3>
+
+                <p>
+                    Sistema desarrollado para registrar
+                    estudiantes y administrar su información.
+                </p>
+
+                <a href="https://github.com/" target="_blank">
+                    Ver evidencia del proyecto
+                </a>
+
+            </article>
+
+            <article>
+
+                <h3>Proyecto de desarrollo web</h3>
+
+                <p>
+                    Página web creada utilizando
+                    HTML y CSS para organizar y presentar información.
+                </p>
+
+            </article>
+
+            <h3>Imagen de mis proyectos</h3>
+
+            <img src="imagenes/proyecto.jpg"
+                 alt="Imagen de un proyecto de programación"
+                 width="300">
+
+            <h3>Presentación multimedia</h3>
+
+            <video width="350" controls>
+                <source src="video.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+
+        </section>
+
+       
+<!-- CONSULTAS CON FORMULARIO -->
+<section id="consultas">
+
+    <h2>Formulario de consultas</h2>
+
+    <p>
+        Si tienes alguna pregunta o deseas comunicarte conmigo,
+        completa el siguiente formulario.
+    </p>
+
+    <form action="#" method="post">
+
+        <!-- NOMBRE -->
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre"
+               placeholder="Escribe tu nombre" required>
+
+        <!-- CORREO -->
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo"
+               placeholder="ejemplo@correo.com" required>
+
+        <!-- TIPO DE CONSULTA -->
+        <label for="tipo">Tipo de consulta:</label>
+
+        <select id="tipo" name="tipo" required>
+            <option value="">Selecciona una opción</option>
+            <option value="informacion">Información</option>
+            <option value="proyectos">Consulta sobre proyectos</option>
+            <option value="programacion">Programación</option>
+            <option value="otros">Otros</option>
+        </select>
+
+        <!-- MENSAJE -->
+        <label for="mensaje">Escribe tu consulta:</label>
+
+        <textarea id="mensaje" name="mensaje"
+                  rows="5"
+                  placeholder="Escribe tu mensaje aquí..."
+                  required></textarea>
+
+        <!-- BOTONES -->
+        <button type="submit">Enviar consulta</button>
+
+        <button type="reset">Limpiar formulario</button>
+
+    </form>
+
+</section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <p>Jorge Mario Misas Agudelo</p>
+
+        <p>Taller evaluativo - Construcción HTML y CSS</p>
+
+        <p>2026</p>
+
+    </footer>
+
+</body>
+
+</html>
+
