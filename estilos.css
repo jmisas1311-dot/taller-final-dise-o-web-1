@@ -141,22 +141,6 @@ article a {
     font-weight: bold;
 }
 
-/* IMAGENES */
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-    margin-top: 10px;
-}
-
-/* VIDEO */
-video {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-    margin-top: 10px;
-}
-
 /* PIE DE PAGINA */
 footer {
     background-color: #1e3a5f;
@@ -254,4 +238,32 @@ form button {
 
 form button:hover {
     background-color: #4a90c2;
+}
+/* AUDIO DE PRESENTACIÓN */
+
+.audio-presentacion {
+    text-align: left;
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+.audio-presentacion h2 {
+    color: #24527a;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4a90c2;
+    padding-bottom: 8px;
+}
+
+.audio-presentacion p {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.audio-presentacion audio {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 10px;
 }
