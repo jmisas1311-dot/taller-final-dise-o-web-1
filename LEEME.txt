@@ -1,1 +1,3 @@
-este proyecto esta vazado en un portafolio personal donde encontraras informacion academica de proyectos entre otros
+este proyecto esta vazado en un portafolio personal donde encontraras informacion academica
+proyectos entre otros , la forma correta es abrir el repositorio abriendo el enlace previamente enviado
+despues lo clonas en tu pc y lo corres en visual studiocode utilizando una extencion live.
